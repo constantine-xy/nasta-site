@@ -18,14 +18,14 @@
   <nav><a href="../support/">Support</a><a href="../privacy/">Integritetspolicy</a><a href="../../privacy/" hreflang="en" lang="en">English</a></nav>
 </header>
 <h1>Integritetspolicy</h1>
-<p class="meta">Gäller från 12 oktober 2026</p>
+<p class="meta">Gäller från 22 december 2026</p>
 <p class="lead">Nästa använder din position på iPhone för att hitta närmaste tunnelbanestation i Stockholm. Appen har inget konto, skickar ingenting om dig till utvecklaren och samlar inte in några uppgifter.</p>
 
 <section class="glance">
   <h2>I korthet</h2>
   <ul>
     <li>Din position används på din iPhone för att välja närmaste station. Den lagras aldrig och skickas ingenstans.</li>
-    <li>Den enda förfrågan går till SL:s öppna avgångstjänst och innehåller en stations id, inte var du befinner dig.</li>
+    <li>Förfrågningar går bara till SL:s öppna tjänster och innehåller stationsnummer, inte var du befinner dig.</li>
     <li>Inget konto, inga annonser, ingen analys, ingen spårning, ingen tredjepartskod.</li>
   </ul>
 </section>
@@ -38,14 +38,20 @@
   <li>Du kan ändra behörigheten när som helst i iOS Inställningar &gt; Integritet och säkerhet &gt; Platstjänster &gt; Nästa.</li>
 </ul>
 
-<h2>Den enda nätverksförfrågan</h2>
-<p>För att visa avgångar frågar Nästa SL:s öppna Transport API (<code>transport.integration.sl.se</code>), som publiceras via Trafiklab, efter avgångarna för en station. Förfrågan innehåller stationens id. Som alla webbservrar ser SL:s server tidpunkten för förfrågan, enhetens IP-adress och vanliga förfrågningsuppgifter, till exempel appens namn och iOS-version. Hur SL hanterar förfrågningar styrs av SL:s egna villkor. Nästa skickar ingenting till utvecklaren eller någon annan.</p>
+<h2>Vad som skickas till SL</h2>
+<p>Nästa använder två av SL:s öppna tjänster, som båda publiceras via Trafiklab:</p>
+<ul>
+  <li><strong>Avgångar</strong> (<code>transport.integration.sl.se</code>): för att visa en stations avgångar skickar Nästa stationens nummer.</li>
+  <li><strong>Reseplaneraren</strong> (<code>journeyplanner.integration.sl.se</code>): bara om du följer ett tåg eller ställer in My Commute. Nästa skickar två stationsnummer, stationen du åker från och den tåget går till, eller dina stationer för hem och jobb, tillsammans med avgångstiden och vilka slags tåg som ska sökas. Inget i förfrågan säger att en station är ditt hem eller jobb.</li>
+</ul>
+<p>Som alla webbservrar ser SL:s servrar tidpunkten för förfrågan, enhetens IP-adress och vanliga förfrågningsuppgifter, till exempel appens namn och iOS-version. Hur SL hanterar förfrågningar styrs av SL:s egna villkor. Nästa skickar ingenting till utvecklaren eller någon annan.</p>
 
 <h2>Lagrat på din iPhone</h2>
 <ul>
-  <li><strong>Dina inställningar:</strong> skyltstil, skyltspråk, antal avgångar per skylt, vilken linje du valt för varje station och om välkomstskärmen har visats.</li>
+  <li><strong>Dina inställningar:</strong> skyltstil, skyltspråk, antal avgångar per skylt, vilken linje du valt för varje station, dina stationer för hem och jobb om du ställt in My Commute och om välkomstskärmen har visats.</li>
   <li><strong>Widgetens senaste tavla:</strong> avgångarna för en station. Den innehåller aldrig någon position.</li>
-  <li>Appen och widgeten delar dessa uppgifter på enheten via en App Group. De lämnar aldrig enheten.</li>
+  <li><strong>Ett tåg du lagt på låsskärmen:</strong> linje, stationer och tider, som iOS behåller tills liveaktiviteten tas bort.</li>
+  <li>Appen och widgeten delar inställningarna och tavlan på enheten via en App Group. Förutom stationsnumren ovan lämnar inget av detta enheten.</li>
   <li>Inställningar &gt; Återställ Nästa tar bort dem, och det gör även att du raderar appen.</li>
 </ul>
 

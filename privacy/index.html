@@ -18,14 +18,14 @@
   <nav><a href="../support/">Support</a><a href="../privacy/">Privacy Policy</a><a href="../sv/privacy/" hreflang="sv" lang="sv">Svenska</a></nav>
 </header>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective 12 October 2026</p>
+<p class="meta">Effective 22 December 2026</p>
 <p class="lead">Nästa uses your location on your iPhone to find the nearest Stockholm metro station. It has no account, sends nothing about you to the developer, and collects no data.</p>
 
 <section class="glance">
   <h2>At a glance</h2>
   <ul>
     <li>Your location is used on your iPhone to pick the nearest station. It is never stored and never sent anywhere.</li>
-    <li>The only request goes to SL's open departure service, and it contains a station's id, not where you are.</li>
+    <li>Requests go only to SL's open services, and they contain station numbers, not where you are.</li>
     <li>No account, no ads, no analytics, no tracking, no third-party code.</li>
   </ul>
 </section>
@@ -38,14 +38,20 @@
   <li>You can change the permission at any time in iOS Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Nästa.</li>
 </ul>
 
-<h2>The one network request</h2>
-<p>To show departures, Nästa asks SL's open Transport API (<code>transport.integration.sl.se</code>), published through Trafiklab, for the departures of one station. The request contains that station's id. Like any web server, SL's server sees the time of the request, your device's IP address and the usual request details, such as the app name and iOS version. How SL handles requests is governed by SL's own policies. Nästa sends nothing to the developer or to anyone else.</p>
+<h2>What is sent to SL</h2>
+<p>Nästa asks two of SL's open services, both published through Trafiklab:</p>
+<ul>
+  <li><strong>Departures</strong> (<code>transport.integration.sl.se</code>): to show a station's departures, Nästa sends that station's number.</li>
+  <li><strong>Journey planner</strong> (<code>journeyplanner.integration.sl.se</code>): only if you follow a train or set up My Commute. Nästa sends two station numbers, the station you leave from and the one the train goes to, or your home and work stations, with the departure time and the kinds of train to look for. Nothing in the request says that a station is your home or work.</li>
+</ul>
+<p>Like any web server, SL's servers see the time of the request, your device's IP address and the usual request details, such as the app name and iOS version. How SL handles requests is governed by SL's own policies. Nästa sends nothing to the developer or to anyone else.</p>
 
 <h2>Stored on your iPhone</h2>
 <ul>
-  <li><strong>Your settings:</strong> sign style, sign language, departures per sign, the line you chose for each station, and whether the welcome screen has been seen.</li>
+  <li><strong>Your settings:</strong> sign style, sign language, departures per sign, the line you chose for each station, your home and work stations if you set up My Commute, and whether the welcome screen has been seen.</li>
   <li><strong>The widget's last board:</strong> one station's departures. It never contains a location.</li>
-  <li>The app and the widget share these on the device through an App Group. They never leave it.</li>
+  <li><strong>A train you put on the Lock Screen:</strong> its line, stations and times, kept by iOS until the Live Activity is removed.</li>
+  <li>The app and the widget share the settings and the board on the device through an App Group. Apart from the station numbers described above, none of this leaves it.</li>
   <li>Settings &gt; Reset Nästa removes them, and so does deleting the app.</li>
 </ul>
 
