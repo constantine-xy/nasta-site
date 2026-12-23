@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy · Nästa</title>
-<meta name="description" content="Nästa uses your location on your iPhone to pick the nearest metro station, never stores or sends it, and collects no data.">
+<meta name="description" content="Nästa uses your location on your iPhone to pick the nearest station, never stores or sends it, and collects no data.">
 <link rel="alternate" hreflang="en" href="./">
 <link rel="alternate" hreflang="sv" href="../sv/privacy/">
 <link rel="icon" type="image/png" href="../images/icon.png">
@@ -18,14 +18,14 @@
   <nav><a href="../support/">Support</a><a href="../privacy/">Privacy Policy</a><a href="../sv/privacy/" hreflang="sv" lang="sv">Svenska</a></nav>
 </header>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective 22 December 2026</p>
-<p class="lead">Nästa uses your location on your iPhone to find the nearest Stockholm metro station. It has no account, sends nothing about you to the developer, and collects no data.</p>
+<p class="meta">Effective 23 December 2026</p>
+<p class="lead">Nästa uses your location on your iPhone to find the nearest station in Stockholm. It has no account, sends nothing about you to the developer, and collects no data.</p>
 
 <section class="glance">
   <h2>At a glance</h2>
   <ul>
     <li>Your location is used on your iPhone to pick the nearest station. It is never stored and never sent anywhere.</li>
-    <li>Requests go only to SL's open services, and they contain station numbers, not where you are.</li>
+    <li>Requests go only to SL, with station numbers, and to Apple Weather, for the same point in central Stockholm whoever asks. Neither says where you are.</li>
     <li>No account, no ads, no analytics, no tracking, no third-party code.</li>
   </ul>
 </section>
@@ -34,24 +34,35 @@
 <ul>
   <li><strong>Only while you use it.</strong> Nästa asks for location <em>While Using the App</em>, never Always. Once the widget uses location, iOS words the choice <em>While Using the App or Widgets</em>.</li>
   <li><strong>When it is used.</strong> The app uses your location while its board is on screen. The widget uses it only when iOS refreshes the widget.</li>
-  <li><strong>What happens to it.</strong> The coordinate is used on the device to pick the nearest station. It is not stored and not sent anywhere.</li>
+  <li><strong>What happens to it.</strong> The coordinate is used on the device to pick the nearest station and to judge how far you have to walk. It is not stored and not sent anywhere.</li>
+  <li><strong>If you turn on Collect Stations.</strong> Nästa also uses it to tell that you are at a metro station, and then keeps that station and the day of your first visit on your iPhone. Collect Stations is off until you turn it on.</li>
   <li>You can change the permission at any time in iOS Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Nästa.</li>
 </ul>
 
 <h2>What is sent to SL</h2>
 <p>Nästa asks two of SL's open services, both published through Trafiklab:</p>
 <ul>
-  <li><strong>Departures</strong> (<code>transport.integration.sl.se</code>): to show a station's departures, Nästa sends that station's number.</li>
+  <li><strong>Departures</strong> (<code>transport.integration.sl.se</code>): to show a station's departures, Nästa sends that station's number. The live map asks for the same 11 metro stations for everyone, while it is open.</li>
   <li><strong>Journey planner</strong> (<code>journeyplanner.integration.sl.se</code>): only if you follow a train or set up My Commute. Nästa sends two station numbers, the station you leave from and the one the train goes to, or your home and work stations, with the departure time and the kinds of train to look for. Nothing in the request says that a station is your home or work.</li>
 </ul>
-<p>Like any web server, SL's servers see the time of the request, your device's IP address and the usual request details, such as the app name and iOS version. How SL handles requests is governed by SL's own policies. Nästa sends nothing to the developer or to anyone else.</p>
+<p>Like any web server, SL's servers see the time of the request, your device's IP address and the usual request details, such as the app name and iOS version. How SL handles requests is governed by SL's own policies. Nästa sends nothing to the developer.</p>
+
+<h2>What is sent to Apple</h2>
+<ul>
+  <li><strong>Apple Weather:</strong> the drawn platform shows Stockholm's weather. Nästa asks Apple's WeatherKit for the weather at one fixed point by T-Centralen, the same for everyone and never your own location.</li>
+  <li><strong>Nästa Pro:</strong> the App Store handles the purchase. Nästa learns only whether you own it, and never sees your payment details.</li>
+</ul>
+<p>How Apple handles these requests is governed by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
 
 <h2>Stored on your iPhone</h2>
 <ul>
-  <li><strong>Your settings:</strong> sign style, sign language, departures per sign, the line you chose for each station, your home and work stations if you set up My Commute, and whether the welcome screen has been seen.</li>
+  <li><strong>Your settings:</strong> such as the trains you ride, the sign style and language, the line, track and exit you chose for each station, your favourite stations, and whether the welcome screen has been seen.</li>
+  <li><strong>My Commute, if you set it up:</strong> your home and work stations, your usual times and your walk to each station.</li>
+  <li><strong>Collect Stations, if you turn it on:</strong> the metro stations you have collected and the day of your first visit to each.</li>
+  <li><strong>The weather:</strong> the latest report for central Stockholm.</li>
   <li><strong>The widget's last board:</strong> one station's departures. It never contains a location.</li>
-  <li><strong>A train you put on the Lock Screen:</strong> its line, stations and times, kept by iOS until the Live Activity is removed.</li>
-  <li>The app and the widget share the settings and the board on the device through an App Group. Apart from the station numbers described above, none of this leaves it.</li>
+  <li><strong>A train you put on the Lock Screen:</strong> its line, stations and times, kept by iOS until the Live Activity is removed. The alert before your stop is also set on your iPhone, not sent from a server.</li>
+  <li>The app and the widget share these on the device through an App Group. Apart from the station numbers described above, none of this leaves it, unless you share a picture of your cards or your year yourself.</li>
   <li>Settings &gt; Reset Nästa removes them, and so does deleting the app.</li>
 </ul>
 
@@ -64,10 +75,10 @@
 </ul>
 
 <h2>Links</h2>
-<p>Settings has a link to the developer's Instagram profile. It opens in Safari only if you tap it.</p>
+<p>Nästa links to this site, Apple Weather's sources, OpenStreetMap's copyright page and the developer's Instagram profile. They open only if you tap them.</p>
 
 <h2>Not affiliated with SL</h2>
-<p>Nästa isn't made by or affiliated with SL (Storstockholms Lokaltrafik). Departures from SL via Trafiklab, licensed CC BY.</p>
+<p>Nästa isn't made by or affiliated with SL (Storstockholms Lokaltrafik). Departures from SL via Trafiklab, licensed CC BY. Weather from Apple Weather. Map data &copy; OpenStreetMap contributors.</p>
 
 <h2>Children</h2>
 <p>The app collects no data from anyone, children included.</p>
