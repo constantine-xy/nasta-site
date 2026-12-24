@@ -55,6 +55,7 @@ footer p { margin: 0 0 6px; }
 .cards { list-style: none; padding: 0; margin: 0; }
 .cards li { background: var(--card); border-radius: 14px; padding: 14px 16px; margin: 0 0 8px; }
 .cards strong { display: block; margin-bottom: 2px; }
+.features { text-align: left; margin-top: 28px; }
 
 /* A sign: lit dots on a dark housing, as on the platform. Decorative only. */
 .sign {
